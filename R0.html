@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำสถานที่ท่องเที่ยวภาคใต้</title>
+    <style>
+        /* Reset some basic styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and overall layout */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #222;
+            color: #fff;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Full-screen container */
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100%;
+            background: linear-gradient(45deg, rgba(255, 118, 52, 1), rgba(255, 136, 0, 1));
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        /* Central content area */
+        .content {
+            text-align: center;
+            color: #fff;
+            animation: fadeIn 2s ease-out;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+            text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .start-button {
+            text-decoration: none;
+            background: linear-gradient(45deg, #00bcd4, #ff4081);
+            color: white;
+            padding: 15px 35px;
+            font-size: 1.4rem;
+            font-weight: 600;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .start-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Destination Section */
+        section#destinations {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 100%;
+            padding: 50px;
+            position: absolute;
+            top: 60%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .destination-card {
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            padding: 30px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            backdrop-filter: blur(10px);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .destination-card h2 {
+            font-size: 2rem;
+            color: #ff5722;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .destination-card p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Animation for fade-in */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Animation for destination cards */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Media queries for mobile responsiveness */
+        @media (max-width: 768px) {
+            section#destinations {
+                flex-direction: column;
+                align-items: center;
+                top: 80%;
+                transform: translateX(-50%);
+            }
+
+            .destination-card {
+                margin-bottom: 30px;
+                width: 80%;
+            }
+
+            h1 {
+                font-size: 3rem;
+            }
+
+            .start-button {
+                font-size: 1.2rem;
+                padding: 12px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main container for the start screen -->
+    <div class="container">
+        <div class="content">
+            <h1>เริ่มต้น</h1>
+            <p>ค้นหาสถานที่ท่องเที่ยวภาคใต้ที่คุณต้องการ</p>
+            <a href="index.html" class="start-button">เริ่มต้นท่องเที่ยว</a>
+        </div>
+    </div>
+
+    <!-- Tourist destinations section -->
+    <section id="destinations">
+        <div class="destination-card">
+            <h2>หาดใหญ่</h2>
+            <p>เมืองใหญ่แห่งภาคใต้ พร้อมแหล่งช้อปปิ้งและสถานที่ท่องเที่ยวที่หลากหลาย</p>
+        </div>
+        <div class="destination-card">
+            <h2>ภูเก็ต</h2>
+            <p>เกาะที่มีชายหาดสวยงามและกิจกรรมทางน้ำมากมาย</p>
+        </div>
+        <div class="destination-card">
+            <h2>กระบี่</h2>
+            <p>เกาะและทะเลที่มีความสวยงามระดับโลก เช่น อ่าวพระนาง</p>
+        </div>
+    </section>
+
+</body>
+</html>
